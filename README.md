@@ -10,7 +10,7 @@
 ## How to Run
 1. Clone repo
 2. Install dependencies
-3. Run `streamlit run app.py`
+3. Run `streamlit run HousePricePrediction.py`
 
 ## Deployment
 Deployed on Streamlit Cloud: [your-link]
@@ -26,7 +26,7 @@ Deployed on Streamlit Cloud: [your-link]
 ## How to Run
 1. Clone repo
 2. Install dependencies
-3. Run: `streamlit run cancer_app.py`
+3. Run: `streamlit run cancerDetection.py`
 
 ## Deployment
 Easily deploy using Streamlit Cloud: https://streamlit.io/cloud
