@@ -9,11 +9,9 @@
 
 ## How to Run
 1. Clone repo
-2. Install dependencies
-3. Run `streamlit run HousePricePrediction.py`
+2. Install dependencies like 'pip install streamlit scikit-learn pandas numpy'
+3. Run `python -m streamlit run HousePricePrediction.py`
 
-## Deployment
-Deployed on Streamlit Cloud: [your-link]
 
 # Breast Cancer Classification Predictor
 
@@ -25,8 +23,6 @@ Deployed on Streamlit Cloud: [your-link]
 
 ## How to Run
 1. Clone repo
-2. Install dependencies
-3. Run: `streamlit run cancerDetection.py`
+2. Install dependencies like 'pip install streamlit scikit-learn pandas numpy'
+3. Run: `python -m streamlit run CancerDetection.py`
 
-## Deployment
-Easily deploy using Streamlit Cloud: https://streamlit.io/cloud
